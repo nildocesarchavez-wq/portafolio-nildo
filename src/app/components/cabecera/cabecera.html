@@ -6,22 +6,19 @@
             <nav class="nav">
                 <ul class="nav-list">
                     <li>
-                        <a routerLinkActive="active" routerLink="" class="nav-link">Inicio</a>
+                        <a routerLink="" class="nav-link" routerLinkActive="active" [routerLinkActiveOptions]="{ exact:true }">Inicio</a>
                     </li>
                     <li>
-                        <a routerLinkActive="active" routerLink="/sobre-mi" class="nav-link">Sobre Mí</a>
+                        <a routerLink="/sobre-mi" class="nav-link" routerLinkActive="active">Sobre Mí</a>
                     </li>
                     <li>
-                        <a routerLinkActive="active" routerLink="/mis-trabajos" class="nav-link">Mis Trabajos</a>
+                        <a routerLink="/hobbies" class="nav-link" routerLinkActive="active">Mis Hobbies</a>
                     </li>
                     <li>
-                        <a routerLinkActive="active" routerLink="/galeria" class="nav-link">Galería</a>
+                        <a routerLink="/galeria" class="nav-link" routerLinkActive="active">Galería</a>
                     </li>
                     <li>
-                        <a routerLinkActive="active" routerLink="/blog" class="nav-link">Blog</a>
-                    </li>
-                    <li>
-                        <a routerLinkActive="active" routerLink="/contacto" class="nav-link">Contacto</a>
+                        <a routerLink="/contacto" class="nav-link" routerLinkActive="active">Contacto</a>
                     </li>
                 </ul>
             </nav>

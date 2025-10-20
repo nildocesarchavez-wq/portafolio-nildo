@@ -1,0 +1,162 @@
+/* ===== CSS ESPECÍFICO PARA GALERÍA ===== */
+
+/* Hero de la galería */
+.gallery-hero {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.gallery-hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.gallery-title {
+    font-size: var(--font-size-4xl);
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.gallery-subtitle {
+    font-size: var(--font-size-xl);
+    opacity: 0.9;
+    margin-bottom: 3rem;
+    line-height: 1.6;
+}
+
+.gallery-stats {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.gallery-stat {
+    text-align: center;
+}
+
+.gallery-stat .stat-number {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.gallery-stat .stat-label {
+    font-size: var(--font-size-base);
+    opacity: 0.9;
+}
+
+/* Navegación de la galería */
+.gallery-nav {
+    background-color: var(--background-light);
+    border-bottom: 1px solid var(--border-light);
+    padding: 1rem 0;
+    position: sticky;
+    top: 70px;
+    z-index: 100;
+}
+
+.gallery-nav-links {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.gallery-nav-link {
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-weight: 500;
+    border-radius: var(--border-radius);
+    transition: var(--transition);
+}
+
+.gallery-nav-link:hover,
+.gallery-nav-link.active {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+/* Sección de momentos */
+.moments-section {
+    padding: 4rem 0;
+}
+
+.moments-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.moment-category {
+    background-color: var(--background-light);
+    padding: 2rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-light);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.moment-category:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-medium);
+}
+
+.moment-header {
+    margin-bottom: 2rem;
+}
+
+.moment-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.moment-header h4 {
+    font-size: var(--font-size-xl);
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.moment-count {
+    background-color: var(--secondary-color);
+    color: white;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: var(--font-size-small);
+    font-weight: 500;
+}
+
+.moment-preview {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    justify-content: center;
+}
+
+.moment-preview img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--background-gray);
+}
+
+.moment-description {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.moment-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.moment-link:hover {
+    color: var(--accent-color);
+}

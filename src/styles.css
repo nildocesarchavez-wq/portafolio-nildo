@@ -1,2 +1,4 @@
 /* You can add global styles to this file, and also import other style files */
 @import url(styles/_root.css);
+@import url(styles/_hero.css);
+@import url(styles/_title_left.css);
