@@ -10,8 +10,8 @@ import { FormsModule } from '@angular/forms';
     styleUrls: ['./formulario.css']
 })
 export class Formulario {
-  @Input() tituloFormulario: string = '';
-  @Output() formularioEnviado = new EventEmitter<string>();
+  @Input() tituloFormulario: string = ''; // Usando input para el título del formulario
+  @Output() formularioEnviado = new EventEmitter<string>(); // Usando output para emitir evento al enviar el formulario
   
   nombre: string = '';
   email: string = '';
