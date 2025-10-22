@@ -4,4 +4,47 @@
         <p class="page-subtitle">Momentos especiales, viajes increíbles y recuerdos que quiero compartir</p>
     </div>
 </section>
-<app-destacadas></app-destacadas>
+<!-- Galería destacada -->
+<section class="featured-gallery">
+  <div class="container">
+    <h3 class="section-title-left">Fotos Destacadas</h3>
+
+    <!-- Botón para mostrar/ocultar galería -->
+    <div class="gallery-controls">
+      <button (click)="mostrarGaleria = !mostrarGaleria" class="btn-toggle">
+        {{ mostrarGaleria ? 'Ocultar Galería' : 'Mostrar Galería' }}
+      </button>
+    </div>
+
+    <!-- Galería con *ngIf -->
+    <div class="featured-photos" *ngIf="mostrarGaleria">
+      <!-- Foto principal (a lo ancho arriba) -->
+      <div class="featured-photo main-photo">
+        <img src="img/destacadas/compasFinos.jpeg" alt="Foto destacada principal">
+        <div class="photo-overlay">
+          <div class="photo-info">
+            <h4>Foto Principal</h4>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grid de fotos secundarias -->
+      <div class="featured-photos-grid">
+        <div
+          class="featured-photo"
+          *ngFor="let foto of fotos"
+          [ngClass]="{'foto-favorita': foto.esFavorita}"
+          [ngStyle]="{'border': foto.esFavorita ? '3px solid gold' : 'none'}">
+          
+          <img [src]="foto.url" [alt]="foto.titulo">
+          <div class="photo-overlay">
+            <div class="photo-info">
+              <h5>{{ foto.titulo }}</h5>
+              <span *ngIf="foto.esFavorita" class="badge-favorito">⭐ Favorita</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
