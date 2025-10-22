@@ -13,45 +13,17 @@
             <!-- Formulario de contacto -->
             <div class="contact-form-section">
                 <h3 class="section-title-left">Envíame un mensaje</h3>
-                <p class="form-description">
-                    ¿Tienes alguna pregunta, propuesta o simplemente quieres saludar? 
-                    Completa el formulario y te responderé lo antes posible.
-                </p>
                 
-                <form class="contact-form" id="contactForm">
-                    <div class="form-row">
-                        <div class="form-group">
-                            <label for="name">Nombre *</label>
-                            <input type="text" id="name" name="name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email *</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="subject">Asunto</label>
-                        <input type="text" id="subject" name="subject">
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="message">Mensaje *</label>
-                        <textarea id="message" name="message" rows="6" required placeholder="Cuéntame, ¿en qué puedo ayudarte?"></textarea>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label class="checkbox-label">
-                            <input type="checkbox" id="privacy" name="privacy" required>
-                            <span class="checkmark"></span>
-                            Acepto que mis datos sean utilizados para responder a mi consulta
-                        </label>
-                    </div>
-                    
-                    <button type="submit" class="btn btn-primary form-submit">Enviar mensaje</button>
-                </form>
+                <!-- Componente hijo -->
+                <app-formulario-contacto 
+                    [tituloFormulario]="titulo"
+                    (formularioEnviado)="mostrarMensaje($event)">
+                </app-formulario-contacto>
                 
-                <div id="form-message" class="form-message" style="display: none;"></div>
+                <!-- Mensaje de confirmación -->
+                <div class="mensaje-confirmacion" *ngIf="mensajeExito">
+                    <p>{{ mensajeExito }}</p>
+                </div>
             </div>
 
             <!-- Información de contacto -->
@@ -73,7 +45,7 @@
                         <div class="contact-details">
                             <h4>Teléfono</h4>
                             <p>+51 931 194 503</p>
-                            <a href="tel:+51 931 194 503" class="contact-link">Llamar</a>
+                            <a href="tel:+51931194503" class="contact-link">Llamar</a>
                         </div>
                     </div>
                     
@@ -81,51 +53,10 @@
                         <div class="contact-icon">📍</div>
                         <div class="contact-details">
                             <h4>Ubicación</h4>
-                            <p>Apurímac, Péru</p>
+                            <p>Apurímac, Perú</p>
                             <span class="contact-note">Disponible para videollamadas</span>
                         </div>
                     </div>
-                </div>
-                
-                <!-- Redes sociales -->
-                <div class="social-contact">
-                    <h4>Sígueme en redes sociales</h4>
-                    <div class="social-links-extended">
-                        <a href="#" class="social-link-ext instagram">
-                            <img src="assets/images/icons/social-media/instagram.svg" alt="Instagram">
-                            <span>@miusuario</span>
-                        </a>
-                        <a href="#" class="social-link-ext facebook">
-                            <img src="assets/images/icons/social-media/facebook.svg" alt="Facebook">
-                            <span>Mi Nombre</span>
-                        </a>
-                        <a href="#" class="social-link-ext twitter">
-                            <img src="assets/images/icons/social-media/twitter.svg" alt="Twitter">
-                            <span>@miusuario</span>
-                        </a>
-                    </div>
-                </div>
-                
-                <!-- Disponibilidad -->
-                <div class="availability">
-                    <h4>Mi disponibilidad</h4>
-                    <div class="availability-info">
-                        <div class="availability-item">
-                            <span class="day">Lun - Vie</span>
-                            <span class="hours">9:00 AM - 6:00 PM</span>
-                        </div>
-                        <div class="availability-item">
-                            <span class="day">Sábados</span>
-                            <span class="hours">10:00 AM - 2:00 PM</span>
-                        </div>
-                        <div class="availability-item">
-                            <span class="day">Domingos</span>
-                            <span class="hours">Solo emergencias</span>
-                        </div>
-                    </div>
-                    <p class="availability-note">
-                        * Horarios en zona horaria local. Respondo emails dentro de 24-48 horas.
-                    </p>
                 </div>
             </div>
         </div>
