@@ -16,19 +16,6 @@ export class Formulario {
   nombre: string = '';
   email: string = '';
   mensaje: string = '';
-  
-  actualizarNombre(evento: any): void {
-      this.nombre = evento.target.value;
-  }
-  
-  actualizarEmail(evento: any): void {
-      this.email = evento.target.value;
-  }
-  
-  actualizarMensaje(evento: any): void {
-      this.mensaje = evento.target.value;
-  }
-  
   enviar(): void {
       if (this.nombre && this.email && this.mensaje) {
           this.formularioEnviado.emit(this.nombre);

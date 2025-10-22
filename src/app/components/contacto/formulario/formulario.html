@@ -1,38 +1,46 @@
 <p class="form-description">{{ tituloFormulario }}</p>
 
 <form class="contact-form">
+    <!-- NOMBRE -->
     <div class="form-group">
         <label for="name">Nombre *</label>
-        <input 
-            type="text" 
+        <input
+            type="text"
             id="name"
-            (input)="actualizarNombre($event)"
+            [(ngModel)]="nombre"
+            name="nombre"
             required>
-        <p class="contador" *ngIf="nombre.length > 0">Caracteres: {{ nombre.length }}</p>
+        <p class="contador" *ngIf="nombre.length > 0">
+            Caracteres: {{ nombre.length }}
+        </p>
     </div>
-    
+
+    <!-- EMAIL -->
     <div class="form-group">
         <label for="email">Email *</label>
-        <input 
-            type="email" 
+        <input
+            type="email"
             id="email"
-            (input)="actualizarEmail($event)"
+            [(ngModel)]="email"
+            name="email"
             required>
     </div>
-    
+
+    <!-- MENSAJE -->
     <div class="form-group">
         <label for="message">Mensaje *</label>
-        <textarea 
+        <textarea
             id="message"
             rows="6"
-            (input)="actualizarMensaje($event)"
-            required 
-            placeholder="Escribe tu mensaje aquí...">
-        </textarea>
+            [(ngModel)]="mensaje"
+            name="mensaje"
+            required
+            placeholder="Escribe tu mensaje aquí..."></textarea>
     </div>
-    
-    <button 
-        type="button" 
+
+    <!-- BOTÓN -->
+    <button
+        type="button"
         class="btn btn-primary form-submit"
         (click)="enviar()">
         Enviar mensaje
