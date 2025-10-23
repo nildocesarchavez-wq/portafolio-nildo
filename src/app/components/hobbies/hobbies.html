@@ -18,7 +18,15 @@
 
 <section class="hobbies-categories">
     <div class="container">
-        <div class="hobbies-cards">
+        
+        <!-- Mensaje de carga (se muestra cuando cargando = true) -->
+        <div *ngIf="cargando" class="loading-box">
+            <div class="spinner"></div>
+            <p>Cargando hobbies...</p>
+        </div>
+
+        <!-- Tarjetas de hobbies (se muestran cuando cargando = false) -->
+        <div class="hobbies-cards" *ngIf="!cargando">
             <div class="hobby-card" *ngFor="let hobby of hobbies">
                 <div class="hobby-card-icon">{{ hobby.icon }}</div>
                 <h4 class="hobby-card-title">{{ hobby.title }}</h4>
@@ -30,5 +38,6 @@
                 </div>
             </div>
         </div>
+
     </div>
 </section>

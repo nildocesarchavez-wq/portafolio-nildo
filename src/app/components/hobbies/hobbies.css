@@ -32,6 +32,40 @@
 }
 
 /* ============================================
+   ANIMACIÓN DE CARGA (NUEVO)
+============================================ */
+.loading-box {
+    text-align: center;
+    padding: 80px 20px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+}
+
+/* Círculo giratorio (spinner) */
+.spinner {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 20px;
+    border: 5px solid #f3f3f3;
+    border-top: 5px solid #667eea;
+    border-radius: 50%;
+    animation: girar 1s linear infinite;
+}
+
+/* Animación de giro */
+@keyframes girar {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.loading-box p {
+    font-size: 1.1rem;
+    color: #4a5568;
+    margin: 0;
+}
+
+/* ============================================
    TARJETAS DE HOBBIES
 ============================================ */
 .hobbies-cards {
